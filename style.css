@@ -1,0 +1,21 @@
+:root{--bg:#0a0a12;--bg2:#0f0f18;--bg3:#14141f;--border:#1c1c30;--accent:#06b6d4;--text:#e4e4f0;--text2:#8888a0;--text3:#555568;--add:rgba(16,185,129,.12);--del:rgba(239,68,68,.12);--add-text:#34d399;--del-text:#f87171;--font:'Inter',sans-serif;--mono:'JetBrains Mono',monospace}
+*{margin:0;padding:0;box-sizing:border-box}body{background:var(--bg);color:var(--text);font-family:var(--font);min-height:100vh;display:flex;justify-content:center;padding:24px}
+.app{width:900px}
+.header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.logo{font-size:16px;color:var(--text2)}.accent{color:var(--accent)}
+.stats{font-size:12px;color:var(--text3)}
+.editors{display:flex;gap:12px;margin-bottom:12px}
+.editor{flex:1;display:flex;flex-direction:column}.editor label{font-size:11px;font-weight:600;color:var(--text3);margin-bottom:4px;text-transform:uppercase}
+.textarea{flex:1;min-height:150px;padding:12px;border-radius:10px;background:var(--bg2);border:1px solid var(--border);color:var(--text);font-family:var(--mono);font-size:13px;line-height:1.6;outline:none;resize:vertical;white-space:pre}.textarea:focus{border-color:var(--accent)}
+.controls{display:flex;justify-content:center;gap:8px;margin-bottom:16px}
+.btn{padding:8px 18px;border-radius:8px;font-size:13px;font-weight:600;border:none;cursor:pointer;font-family:var(--font);transition:all .2s}
+.btn-primary{background:linear-gradient(135deg,#06b6d4,#0891b2);color:#fff}.btn-primary:hover{transform:translateY(-1px)}
+.btn-sm{background:var(--bg3);color:var(--text2)}.btn-sm:hover{color:var(--text)}
+.diff-output{background:var(--bg2);border:1px solid var(--border);border-radius:12px;overflow:hidden;font-family:var(--mono);font-size:12px;line-height:1.7}
+.diff-line{display:flex;border-bottom:1px solid var(--border)}.diff-line:last-child{border-bottom:none}
+.line-num{width:40px;padding:2px 8px;text-align:right;color:var(--text3);background:var(--bg3);flex-shrink:0;user-select:none;font-size:11px}
+.line-content{flex:1;padding:2px 12px;white-space:pre-wrap;word-break:break-all}
+.diff-add{background:var(--add)}.diff-add .line-content{color:var(--add-text)}
+.diff-del{background:var(--del)}.diff-del .line-content{color:var(--del-text)}
+.diff-add .line-num{background:rgba(16,185,129,.1)}.diff-del .line-num{background:rgba(239,68,68,.1)}
+.diff-header{padding:8px 12px;background:var(--bg3);color:var(--text3);font-size:11px;font-weight:600}
